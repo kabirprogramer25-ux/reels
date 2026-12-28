@@ -1,4 +1,4 @@
 <!doctype html><html lang=ru><meta charset=utf-8><link rel=icon href="data:,"><link rel=stylesheet href=/studio/fonts.css>
 <script type=importmap>{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
 <canvas id=o lang=ru width=1080 height=1920></canvas>
-<script type=module>await import('/scenes/'+new URLSearchParams(location.search).get('scene')+'/main.js')</script>
+<script type=module>const q=new URLSearchParams(location.search);await import('/'+(q.get('dir')||'scenes')+'/'+q.get('scene')+'/main.js')</script>
