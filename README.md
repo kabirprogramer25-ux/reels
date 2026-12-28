@@ -1,6 +1,6 @@
 # reels
 
-3D-студия роликов для Instagram [@devbykabir](https://www.instagram.com/devbykabir/): разработка, ИИ и то, что сейчас в тренде.
+Студия постов для Instagram [@devbykabir](https://www.instagram.com/devbykabir/): разработка, ИИ и то, что сейчас в тренде.
 
 - `studio/`: сборка (Three.js в Chrome, ffmpeg) и шрифты
 - `scenes/ДАТА-ТЕМА/`: `main.js` (сцена), `audio.py` (звук), `post.md` (описание поста)
@@ -16,7 +16,9 @@
     python3 studio/render.py still 2026-12-29-antigravity 0 4 8.8 12.6
     python3 studio/render.py video 2026-12-29-antigravity
 
-## Стиль
+Форматы и правила чередования: [FORMATS.md](FORMATS.md)
+
+## Стиль 3D-роликов
 
 - Тёмная комната с тёплой лампой, 3D-телефон, оранжевый `#FF6A1A`, кремовый `#FFEBDA`.
 - 15–18 секунд, новое событие каждые 1–1,5 секунды, камера всё время движется, один главный трюк по теме.

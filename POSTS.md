@@ -5,5 +5,5 @@
 
 | Дата | Формат | Тема | Папка | Статус |
 |---|---|---|---|---|
-| 2026-12-29 | Reels | Google Antigravity на Android и iOS | scenes/2026-12-29-antigravity | вне расписания, [вышел ночью](https://www.instagram.com/reel/DhgdYcEvd6z/) |
-| 2026-12-29 | Карусель | 7 проверок кода от ИИ | carousels/2026-12-29-7-proverok | вне расписания, черновик |
+| 2026-12-29 | 3d | Google Antigravity на Android и iOS | scenes/2026-12-29-antigravity | вне расписания, [вышел ночью](https://www.instagram.com/reel/DhgdYcEvd6z/) |
+| 2026-12-29 | карусель (3D) | 7 проверок кода от ИИ | carousels/2026-12-29-7-proverok | вне расписания, черновик |
