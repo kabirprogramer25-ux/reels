@@ -122,7 +122,7 @@ window.draw=t=>{
  cam.position.set(...c);cam.up.set(Math.sin(ro),Math.cos(ro),0);cam.lookAt(...l);g.render(S,cam);
  X.globalAlpha=1;X.globalCompositeOperation='source-over';X.drawImage(g.domElement,0,0);B.globalCompositeOperation='copy';B.filter='brightness(.62) contrast(2.6) blur(9px)';B.drawImage(g.domElement,0,0,W/4,H/4);X.globalCompositeOperation='lighter';X.globalAlpha=.36;X.drawImage(bl,0,0,W,H);X.globalAlpha=1;X.globalCompositeOperation='source-over';
  const G=X.createLinearGradient(0,0,0,700);G.addColorStop(0,'rgba(8,5,8,.6)');G.addColorStop(1,'rgba(8,5,8,0)');X.fillStyle=G;X.fillRect(0,0,W,700);
- title([['НАНЯЛИ'],['ИИ-СТАЖЁРА',OR]],t,-1,2.15,{still:1,z:230,y:500});
+ title([['НАНЯЛИ'],['ИИ-СТАЖЁРА',OR]],t,-1,2.15,{still:1,z:230,y:window.COVER?640:500});
  title([['ДЕНЬ 1'],['ЗАКРЫЛ ВСЕ ЗАДАЧИ',OR]],t,2.25,4.6,{z:190,y:440});
  if(t>2.3&&t<4.6){const n=Math.max(0,Math.round(147*(1-p(t,2.4,4.25))));X.globalAlpha=out(p(t,2.3,2.5));rr(X,W/2-200,480,400,92,46,n?'rgba(23,14,9,.88)':'#2f8a4a');tx(X,n?`осталось: ${n}`:'осталось: 0 ✓',W/2,541,M(42,700),CR,'center');X.globalAlpha=1}
  title([['КОМАНДА'],['В ВОСТОРГЕ',OR]],t,4.75,6.65,{z:200,y:450});
