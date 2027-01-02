@@ -53,7 +53,7 @@ if __name__ == '__main__':
         if any(q.exitcode for q in ps): sys.exit('render failed')
         subprocess.run([sys.executable, f'scenes/{scene}/audio.py', 'build/a.wav'], check=True)
         open('build/l.txt', 'w').write('file p1.mp4\nfile p2.mp4\n'); out = f'videos/{scene}.mp4'
-        kbps = min(5000, int(9 * 8000 / dur) - 200)
+        kbps = min(5000, int(float(os.environ.get('MB', 9)) * 8000 / dur) - 200)  # длинный ролик: MB=28 python3 studio/render.py …
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-i', 'build/l.txt', '-i', 'build/a.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium',
             '-b:v', f'{kbps}k', '-maxrate', '6500k', '-bufsize', '9000k', '-pix_fmt', 'yuv420p', '-g', '60', *BT, '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', out], check=True)
         print(out, round(os.path.getsize(out) / 1e6, 1), 'MB')
